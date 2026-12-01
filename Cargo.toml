@@ -17,7 +17,7 @@ clap = { version = "4", features = ["derive"] }
 futures = "0.3"
 fs2 = "0.4"
 getrandom = "0.4"
-rcgen = "0.13"
+rcgen = "0.14"
 tokio-rustls = { version = "0.26", default-features = false, features = ["ring"] }
 tempfile = "3"
 hmac = "0.13"
